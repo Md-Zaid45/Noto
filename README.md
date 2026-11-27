@@ -6,7 +6,7 @@
 
 Write structured notes, turn them into flashcards and quizzes, and chat with an AI tutor that answers from *your own content*.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-noto--rust.vercel.app-000?logo=vercel&logoColor=white)](https://noto-rust.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-noto--rust.vercel.app-000?logo=vercel&logoColor=white)](https://noto-rust.vercel.app/)
 [![API](https://img.shields.io/badge/API-Render-46E3B7?logo=render&logoColor=white)](https://noto-1-qwzb.onrender.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](#license)
 
@@ -18,7 +18,7 @@ Write structured notes, turn them into flashcards and quizzes, and chat with an 
 [![Express](https://img.shields.io/badge/Express-5-000?logo=express&logoColor=white)](https://expressjs.com/)
 [![MongoDB Atlas](https://img.shields.io/badge/MongoDB-Atlas_Vector_Search-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/products/platform/atlas-vector-search)
 
-[**Live Demo**](https://noto-rust.vercel.app) · [**API**](https://noto-1-qwzb.onrender.com) · [**Report a Bug**](https://github.com/Md-Zaid45/Noto/issues)
+[**Live Demo**](https://noto-rust.vercel.app/) · [**API**](https://noto-1-qwzb.onrender.com) · [**Report a Bug**](https://github.com/Md-Zaid45/Noto/issues)
 
 </div>
 
